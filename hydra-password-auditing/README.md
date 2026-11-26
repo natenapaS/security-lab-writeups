@@ -1,6 +1,6 @@
 # Lab Writeup — Password Auditing with Hydra
 
-**Author:** Netnapa Srimek · 2026-11-26
+**Author:** Natenapa Srimek · 2026-11-26
 
 A self-contained penetration-testing lab: using THC-Hydra on Kali Linux to test
 the authentication strength of a deliberately vulnerable target, and the defenses
