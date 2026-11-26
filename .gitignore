@@ -1,0 +1,9 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# Never commit real secrets or unauthorized test output
+*.pcap
+secrets/
+creds/
